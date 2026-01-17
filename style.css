@@ -43,7 +43,7 @@ body {
   to   { transform: rotate(360deg); }
 }
 .petal {
-  position: fixed;  /* FIXED để không scroll theo page */
+  position: fixed;
   width: 30px;
   height: 30px;
   opacity: 0.9;
